@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AcceleratorBot – Nexus Accelerator Application Assistant</title>
+  <meta name="description" content="AI-powered application assistant for Nexus Accelerator. Ask questions about the program, upload your CV, and receive an indicative fit assessment." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- ================================================================
+       HEADER
+  ================================================================ -->
+  <header class="header">
+    <div class="header-brand">
+      <div class="brand-logo">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="14" cy="14" r="13" stroke="url(#grad1)" stroke-width="2"/>
+          <path d="M8 14 L14 8 L20 14 L14 20 Z" fill="url(#grad1)"/>
+          <defs>
+            <linearGradient id="grad1" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#818cf8"/>
+              <stop offset="1" stop-color="#a78bfa"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">AcceleratorBot</span>
+        <span class="brand-sub">Nexus Accelerator · Application Assistant</span>
+      </div>
+    </div>
+    <div class="header-badges">
+      <span class="badge badge-ai-act" title="This system is subject to EU AI Act transparency obligations (Art. 52). Scoring is indicative only.">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7v10c0 5.55 3.84 10.74 10 12 6.16-1.26 10-6.45 10-12V7L12 2z"/></svg>
+        EU AI Act Compliant
+      </span>
+      <span class="badge badge-status" id="status-badge">
+        <span class="status-dot"></span>
+        Connecting…
+      </span>
+    </div>
+  </header>
+
+  <!-- ================================================================
+       MAIN LAYOUT
+  ================================================================ -->
+  <main class="main-layout">
+
+    <!-- Sidebar info panel -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-section">
+        <h3 class="sidebar-title">What I can help with</h3>
+        <ul class="capability-list">
+          <li>
+            <span class="cap-icon">📋</span>
+            <span>Program details &amp; structure</span>
+          </li>
+          <li>
+            <span class="cap-icon">📅</span>
+            <span>Cohort dates &amp; deadlines</span>
+          </li>
+          <li>
+            <span class="cap-icon">💶</span>
+            <span>Fees, discounts &amp; equity terms</span>
+          </li>
+          <li>
+            <span class="cap-icon">📄</span>
+            <span>CV upload &amp; analysis</span>
+          </li>
+          <li>
+            <span class="cap-icon">🎯</span>
+            <span>Application fit assessment</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <h3 class="sidebar-title">Suggested questions</h3>
+        <div class="suggestion-chips" id="suggestion-chips">
+          <button class="chip" data-msg="How long is the program?">How long is the program?</button>
+          <button class="chip" data-msg="When is the next cohort starting?">Next cohort date?</button>
+          <button class="chip" data-msg="What equity percentage do you take?">Equity terms?</button>
+          <button class="chip" data-msg="How much are the program fees?">Program fees?</button>
+          <button class="chip" data-msg="Are there any discounts available?">Any discounts?</button>
+          <button class="chip" data-msg="What are the selection criteria?">Selection criteria?</button>
+        </div>
+      </div>
+
+      <!-- CV upload status (hidden until upload) -->
+      <div class="sidebar-section cv-section" id="cv-section" style="display:none;">
+        <h3 class="sidebar-title">Uploaded CV</h3>
+        <div class="cv-badge" id="cv-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>
+          <span id="cv-filename">document.pdf</span>
+          <button class="cv-remove" id="cv-remove-btn" title="Remove CV">×</button>
+        </div>
+        <p class="cv-hint">The bot will reference your CV in its questions.</p>
+      </div>
+
+      <!-- AI Act transparency notice -->
+      <div class="sidebar-section ai-act-notice">
+        <div class="notice-icon">⚖️</div>
+        <p class="notice-text">
+          <strong>AI Act Notice.</strong> You are interacting with an AI system. Any score or assessment produced is <em>indicative only</em> and is subject to human review before any decision is made. Slearnt retains final decision authority.
+        </p>
+      </div>
+    </aside>
+
+    <!-- Chat panel -->
+    <section class="chat-panel">
+
+      <!-- Message list -->
+      <div class="message-list" id="message-list" role="log" aria-live="polite" aria-label="Chat messages">
+
+        <!-- Welcome message (rendered by JS on load) -->
+        <div class="welcome-card" id="welcome-card">
+          <div class="welcome-icon">🚀</div>
+          <h2 class="welcome-title">Welcome to Slearnt</h2>
+          <p class="welcome-body">
+            I'm your AI application assistant for <strong>Nexus Accelerator</strong>.
+            Ask me anything about the program, or upload your CV to get a personalised experience.
+          </p>
+          <p class="welcome-hint">
+            After we've talked for a bit and you've uploaded your CV, I'll generate an indicative fit score for your application.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Typing indicator -->
+      <div class="typing-indicator" id="typing-indicator" style="display:none;" aria-hidden="true">
+        <div class="typing-avatar">A</div>
+        <div class="typing-dots">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <!-- Score card (hidden until scoring triggers) -->
+      <div class="score-card" id="score-card" style="display:none;" role="region" aria-label="Application assessment">
+        <div class="score-card-header">
+          <span class="score-card-icon">🎯</span>
+          <div>
+            <h3 class="score-card-title">Application Assessment</h3>
+            <p class="score-card-sub">AI Act – Indicative only · Human review required</p>
+          </div>
+        </div>
+        <div class="score-meter-wrap">
+          <div class="score-meter-track">
+            <div class="score-meter-fill" id="score-meter-fill"></div>
+          </div>
+          <span class="score-value" id="score-value">–</span>
+        </div>
+        <div class="verdict-badge" id="verdict-badge">–</div>
+        <p class="score-justification" id="score-justification"></p>
+        <p class="score-disclaimer">
+          ⚠️ This score is generated by an AI system and is <strong>indicative only</strong>.
+          It does not constitute a formal offer or rejection. All applications are reviewed by Nexus Accelerator partners.
+        </p>
+      </div>
+
+      <!-- Input area -->
+      <div class="input-area">
+        <label class="attach-btn" for="cv-file-input" title="Upload your CV (PDF)" id="attach-label">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/>
+          </svg>
+          <input type="file" id="cv-file-input" accept=".pdf" style="display:none;" aria-label="Upload CV PDF" />
+        </label>
+
+        <div class="input-wrapper">
+          <textarea
+            id="message-input"
+            class="message-input"
+            placeholder="Ask me about the program, or tell me about your startup…"
+            rows="1"
+            aria-label="Type your message"
+          ></textarea>
+        </div>
+
+        <button class="send-btn" id="send-btn" title="Send message" aria-label="Send message" disabled>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

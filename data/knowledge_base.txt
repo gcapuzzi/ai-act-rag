@@ -1,0 +1,202 @@
+SLEARNT – Knowledge Base
+========================
+(Used by Slearnt to answer founder questions via RAG)
+
+---
+
+SECTION 1: ABOUT SLEARNT
+------------------------
+Slearnt is a pan-European startup accelerator focused on deep-tech, AI, and sustainability ventures. We support early-stage startups (pre-seed to seed) with a structured 6-month program, hands-on mentorship, and access to a curated network of investors and corporate partners.
+
+Our mission is to turn ambitious founders into world-class operators by combining intensive coaching, access to capital, and a strong peer community.
+
+---
+
+SECTION 2: PROGRAM OVERVIEW
+-----------------------------
+Program Duration: The Slearnt program lasts 4 months (approximately 26 weeks).
+
+Program Format: The program is a hybrid format — the first 4 weeks are intensive and in-person at our hub in Amsterdam. The remaining 22 weeks are remote-first, with monthly in-person sprints (2-day workshops).
+
+Key Milestones:
+- Week 1–4: Bootcamp (onboarding, lean canvas, team dynamics)
+- Week 5–12: Product-market fit deep-dive, customer discovery sprints
+- Week 13–20: Growth & go-to-market strategy, first revenue milestones
+- Week 21–26: Investor readiness, Demo Day preparation, graduation
+
+Demo Day: Takes place at the end of month 6. Startups pitch to 80+ investors, VCs, and corporate partners in Amsterdam.
+
+---
+
+SECTION 3: COHORT SCHEDULE
+----------------------------
+Cohorts per Year: Nexus runs 2 cohorts per year — a Spring cohort and an Autumn cohort.
+
+Spring Cohort 2026:
+  - Application Deadline: March 15, 2026
+  - Interviews: March 25 – April 5, 2026
+  - Program Start: May 5, 2026
+  - Demo Day: November 7, 2026
+
+Autumn Cohort 2026:
+  - Application Deadline: August 31, 2026
+  - Interviews: September 10–20, 2026
+  - Program Start: October 6, 2026
+  - Demo Day: April 10, 2027
+
+Spring Cohort 2026 (next cohort):
+  - Application Deadline: March 14, 2026
+  - Interviews: March 23 – April 3, 2026
+  - Program Start: May 4, 2026
+  - Demo Day: November 6, 2026
+
+Cohort Size: Each cohort accepts 12–15 startups. The selection process is highly competitive — historically, we receive 400–600 applications per cohort and accept approximately 3%.
+
+---
+
+SECTION 4: PROGRAM FEES
+-------------------------
+Program Participation Fee: €4,500 per startup (one-time, covers both co-founders).
+
+What the fee covers:
+- Access to all workshops, masterclasses, and mentoring sessions
+- Co-working space in Amsterdam during the bootcamp phase
+- Legal, finance, and HR advisory sessions (up to 10 hours)
+- AWS, Google Cloud, and Azure startup credits (up to $25,000 combined)
+- Press & PR support for Demo Day
+- Alumni network lifetime access
+
+Payment Options:
+1. Full payment on program start (10% discount → €4,050)
+2. Two installments: 50% on start, 50% at month 3 (no discount)
+3. Deferred payment: full fee deducted from grant/first investment close (if applicable, case-by-case approval required)
+
+Discounts:
+- Early-bird discount: 15% if application is submitted more than 6 weeks before the deadline
+- Female-founded / underrepresented-founders discount: 20% (cumulative with early-bird, max 30% total)
+- Returning alumni (re-applying with a new venture): 25%
+
+Scholarships: A limited number of full-fee waivers are available for founders from Sub-Saharan Africa, MENA, and Southeast Asia. Apply separately in the application form.
+
+---
+
+SECTION 5: EQUITY
+------------------
+Equity Model: Nexus Accelerator takes a standard equity stake of 6% in exchange for program participation and access to our investor network.
+
+Investment Instrument: The equity is formalized via a SAFE (Simple Agreement for Future Equity) with a valuation cap of €2,500,000 (pre-money) and a 20% discount on the next priced round.
+
+Pre-money Valuation Cap: €2,500,000
+
+Pro-rata Rights: Nexus retains pro-rata rights on the next financing round up to €500K investment.
+
+No Additional Fees for Equity: The 6% equity and program fee are the only financial obligations. There are no hidden fees, success fees, or revenue-sharing arrangements.
+
+Negotiation: The equity percentage is non-negotiable for standard cohort participants. However, startups that have already raised more than €500K or have significant traction may apply to the Nexus Scale program (a separate track with 3% equity and a higher valuation cap).
+
+---
+
+SECTION 6: SELECTION CRITERIA
+--------------------------------
+We evaluate applications holistically. Our primary criteria are:
+
+1. Team Quality (40% weight)
+   - Complementary co-founder skills (technical + business)
+   - Relevant domain expertise
+   - Prior startup or industry experience
+   - Resilience and adaptability track record
+
+2. Problem & Market (25% weight)
+   - Clarity of the problem being solved
+   - Size and accessibility of the target market (prefer €500M+ TAM)
+   - Evidence of customer pain (qualitative and quantitative)
+
+3. Solution & Differentiation (20% weight)
+   - Uniqueness and defensibility of the solution
+   - Technical innovation or IP potential
+   - Early product / MVP evidence
+
+4. Traction (15% weight)
+   - Letters of Intent (LOIs), pilot customers, waitlists
+   - Revenue (any amount is positive)
+   - User feedback and iteration evidence
+
+Preferred Sectors: Deep Tech, AI/ML, Climate Tech, HealthTech, FinTech, EdTech, FoodTech. We do not fund crypto/NFT projects, social media platforms, or e-commerce companies without significant proprietary technology.
+
+---
+
+SECTION 7: WHAT FOUNDERS GET
+------------------------------
+Mentorship:
+- Assigned 2 dedicated mentors (1 domain expert + 1 investor mentor) for the full 6 months
+- Access to a network of 120+ mentors across Europe and the US
+- Weekly 1-on-1 office hours (up to 2 hours/week)
+
+Community:
+- Peer cohort of 12–15 diverse startups
+- Alumni network of 250+ Nexus graduates
+- Slack community with real-time support
+
+Capital Access:
+- Warm introductions to 80+ VC firms in our network
+- Featured slot at Demo Day
+- Nexus Follow-on Fund: eligible startups may receive an additional €50K–€200K investment from our SPV
+
+Perks & Credits:
+- AWS, GCP, Azure credits (up to $25,000 total)
+- HubSpot, Notion, Stripe, Intercom, and 30+ SaaS discounts
+- Free access to legal templates (term sheets, SAFEs, NDAs, employment contracts)
+
+Media & PR:
+- TechCrunch, Sifted, The Next Web press outreach at Demo Day
+- Nexus social media promotion (LinkedIn, Twitter/X, newsletter – 18,000 subscribers)
+
+---
+
+SECTION 8: APPLICATION PROCESS
+--------------------------------
+Step 1: Online Application Form
+   Fill out the Nexus application at apply.nexusaccelerator.eu. The form asks about your team, problem, solution, market, traction, and funding history. Time to complete: approximately 45–60 minutes.
+
+Step 2: Video Pitch (optional but strongly recommended)
+   Submit a 3-minute video introducing your team and explaining your startup. Upload to YouTube/Vimeo (unlisted is fine) and include the link in the form.
+
+Step 3: First-Round Review
+   Applications are reviewed within 3 weeks of the deadline. We shortlist approximately 15% of applicants for interviews.
+
+Step 4: Founder Interviews (30-minute video call)
+   Shortlisted teams are invited for a 30-minute video interview with two Nexus partners. We discuss the business, the team dynamics, and your vision for the next 12 months.
+
+Step 5: Final Decision
+   Decisions are communicated within 5 business days after the interview. Accepted founders receive a formal offer letter with the SAFE term sheet.
+
+Step 6: Onboarding
+   Accepted founders complete legal paperwork, pay the program fee, and join the pre-cohort Slack workspace. Onboarding materials are sent 3 weeks before program start.
+
+---
+
+SECTION 9: FREQUENTLY ASKED QUESTIONS
+----------------------------------------
+Q: Can solo founders apply?
+A: Yes, solo founders can apply, but we strongly prefer founding teams of 2–3. If you are a solo founder, demonstrate clearly why you don't need a co-founder at this stage.
+
+Q: Do I need a registered company?
+A: No. We accept applications from unincorporated teams. However, you must incorporate before signing the SAFE (we can assist with this through our legal partners).
+
+Q: Do you accept hardware startups?
+A: Yes, we accept hardware, deep tech, and biotech startups. Note that you may need to make use of our lab partner network for prototyping.
+
+Q: Can I apply if I am still employed full-time?
+A: You must commit to at least 80% of your working time to the startup during the program. We strongly prefer founders who have transitioned full-time, or have a clear transition plan.
+
+Q: What happens if I do not raise after Demo Day?
+A: We continue supporting alumni through our network. Many startups raise 3–12 months after Demo Day. You retain access to the alumni network and mentors.
+
+Q: Is the program available in languages other than English?
+A: The program is conducted entirely in English. Strong English proficiency (written and spoken) is required.
+
+Q: Can I re-apply if rejected?
+A: Yes. We encourage founders to iterate on their application and re-apply to a future cohort. Feedback calls are available for all interviewed applicants.
+
+Q: What is your success rate?
+A: 78% of Nexus graduates have gone on to raise a priced round within 18 months of Demo Day. Our portfolio companies have collectively raised over €180M.

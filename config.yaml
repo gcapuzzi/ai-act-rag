@@ -1,0 +1,38 @@
+# Slearnt – Application Configuration
+# All sensitive values (API keys) must be stored in .env
+
+app:
+  name: "Slearnt"
+  version: "1.0.0"
+  host: "127.0.0.1"
+  port: 8000
+  frontend_dir: "frontend"
+
+llm:
+  model: "gpt-4o-mini"
+  temperature: 0.4
+  max_tokens: 1024
+  # Minimum conversation turns before scoring is triggered
+  scoring_trigger_turns: 4
+
+embeddings:
+  model: "text-embedding-3-small"
+
+vector_store:
+  # ChromaDB persistent storage directory
+  persist_directory: "./chroma_db"
+  collection_name: "accelerator_knowledge"
+  # Number of chunks to retrieve for RAG context
+  top_k: 5
+
+ingestion:
+  knowledge_base_path: "data/knowledge_base.txt"
+  # Approximate characters per chunk
+  chunk_size: 800
+  # Characters of overlap between consecutive chunks
+  chunk_overlap: 100
+
+scoring:
+  # Score thresholds for verdict labels
+  strong_fit_threshold: 75
+  possible_fit_threshold: 50
